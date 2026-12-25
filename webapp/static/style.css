@@ -1,0 +1,47 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.delete-form {
+  display: inline;
+}
+
+.hazard-strip {
+  background: repeating-linear-gradient(45deg, rgb(250, 204, 21) 0 18px, rgb(23, 23, 23) 18px 36px);
+  height: 18px;
+}
+
+.field {
+  border: 2px solid rgb(23, 23, 23);
+  border-radius: 6px;
+  padding: 8px 10px;
+  background: white;
+  width: 100%;
+}
+
+#map {
+  height: clamp(240px, 45vh, 300px);
+  border-radius: 10px;
+  border: 2px solid rgb(23, 23, 23);
+}
+
+[x-cloak] {
+  display: none !important;
+}
+
+@media (max-width: 767px) {
+  html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+  input:not([type="checkbox"]):not([type="radio"]), select, textarea {
+    font-size: 16px;
+    min-height: 48px;
+  }
+  button {
+    min-height: 44px;
+  }
+  img {
+    max-width: 100%;
+  }
+}
